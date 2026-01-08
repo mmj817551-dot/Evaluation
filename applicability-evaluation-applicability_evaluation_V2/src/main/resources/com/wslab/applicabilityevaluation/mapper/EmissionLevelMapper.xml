@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper
+        PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.wslab.applicabilityevaluation.mapper.EmissionLevelMapper">
+
+    <resultMap id="BaseResultMap" type="com.wslab.applicabilityevaluation.model.po.EmissionLevel">
+            <id property="id" column="id" jdbcType="INTEGER"/>
+            <result property="level_id" column="Level_id" jdbcType="BIGINT"/>
+            <result property="level" column="level" jdbcType="VARCHAR"/>
+            <result property="request" column="request" jdbcType="VARCHAR"/>
+            <result property="implementationData" column="ImplementationData" jdbcType="DATE"/>
+            <result property="applicableWaterArea_id" column="ApplicableWaterArea_id" jdbcType="BIGINT"/>
+    </resultMap>
+
+    <sql id="Base_Column_List">
+        id,Level_id,level,
+        request,ImplementationData,ApplicableWaterArea_id
+    </sql>
+</mapper>

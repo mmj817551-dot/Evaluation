@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE mapper
+        PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.wslab.applicabilityevaluation.mapper.GearboxMapper">
+    <resultMap id="GearboxMap" type="com.wslab.applicabilityevaluation.model.po.Gearbox">
+        <!-- 主键字段映射 -->
+        <id property="id" column="id"/>
+        <result property="model" column="齿轮箱型号"/>
+        <result property="price" column="齿轮箱价格"/>
+        <result property="gearRatio" column="齿轮箱传动比"/>
+        <result property="torqueCapacity" column="齿轮箱扭矩容量"/>
+        <result property="material" column="齿轮箱材质"/>
+        <result property="noiseLevel" column="齿轮箱噪声等级"/>
+        <result property="durability" column="齿轮箱耐久性"/>
+        <result property="weight" column="齿轮箱重量"/>
+        <result property="maintenancePeriod" column="维护周期"/>
+        <result property="vibrationLevel" column="振动等级"/>
+        <result property="temperatureRange" column="工作温度范围"/>
+        <result property="applicableWaterArea" column="适用水域"/>
+    </resultMap>
+
+    <!-- 查询所有 Gearbox 记录 -->
+    <select id="findAll" resultMap="GearboxMap">
+        SELECT * FROM gearbox
+    </select>
+
+    <!-- 查询所有齿轮箱的ID -->
+    <select id="getAllIds" resultType="java.lang.Integer">
+        SELECT id FROM gearbox
+    </select>
+
+    <!-- 查询特定的 Gearbox 记录 -->
+    <select id="findById" resultMap="GearboxMap">
+        SELECT * FROM gearbox WHERE id = #{id}
+    </select>
+
+    <!-- 插入新齿轮箱 -->
+    <insert id="insert" parameterType="com.wslab.applicabilityevaluation.model.po.Gearbox" useGeneratedKeys="true" keyProperty="id">
+        INSERT INTO gearbox(齿轮箱型号, 齿轮箱价格, 齿轮箱传动比, 齿轮箱扭矩容量, 齿轮箱材质, 齿轮箱噪声等级, 齿轮箱耐久性, 齿轮箱重量, 维护周期, 振动等级, 工作温度范围, 适用水域)
+        VALUES (#{model}, #{price}, #{gearRatio}, #{torqueCapacity}, #{material}, #{noiseLevel}, #{durability}, #{weight}, #{maintenancePeriod}, #{vibrationLevel}, #{temperatureRange}, #{applicableWaterArea})
+    </insert>
+
+    <!-- 更新齿轮箱 -->
+    <update id="update" parameterType="com.wslab.applicabilityevaluation.model.po.Gearbox">
+        UPDATE gearbox
+        <set>
+            <if test="model != null">齿轮箱型号 = #{model},</if>
+            <if test="price != null">齿轮箱价格 = #{price},</if>
+            <if test="gearRatio != null">齿轮箱传动比 = #{gearRatio},</if>
+            <if test="torqueCapacity != null">齿轮箱扭矩容量 = #{torqueCapacity},</if>
+            <if test="material != null">齿轮箱材质 = #{material},</if>
+            <if test="noiseLevel != null">齿轮箱噪声等级 = #{noiseLevel},</if>
+            <if test="durability != null">齿轮箱耐久性 = #{durability},</if>
+            <if test="weight != null">齿轮箱重量 = #{weight},</if>
+            <if test="maintenancePeriod != null">维护周期 = #{maintenancePeriod},</if>
+            <if test="vibrationLevel != null">振动等级 = #{vibrationLevel},</if>
+            <if test="temperatureRange != null">工作温度范围 = #{temperatureRange},</if>
+            <if test="applicableWaterArea != null">适用水域 = #{applicableWaterArea}</if>
+        </set>
+        WHERE id = #{id}
+    </update>
+
+    <!-- 删除齿轮箱 -->
+    <delete id="delete" parameterType="long">
+        DELETE FROM gearbox WHERE id = #{id}
+    </delete>
+
+    <!-- 批量插入齿轮箱 -->
+    <insert id="batchInsert" parameterType="list">
+        INSERT INTO gearbox(齿轮箱型号, 齿轮箱价格, 齿轮箱传动比, 齿轮箱扭矩容量, 齿轮箱材质, 齿轮箱噪声等级, 齿轮箱耐久性, 齿轮箱重量, 维护周期, 振动等级, 工作温度范围, 适用水域)
+        VALUES
+        <foreach collection="list" item="item" separator=",">
+            (#{item.model}, #{item.price}, #{item.gearRatio}, #{item.torqueCapacity}, #{item.material}, #{item.noiseLevel}, #{item.durability}, #{item.weight}, #{item.maintenancePeriod}, #{item.vibrationLevel}, #{item.temperatureRange}, #{item.applicableWaterArea})
+        </foreach>
+    </insert>
+</mapper>

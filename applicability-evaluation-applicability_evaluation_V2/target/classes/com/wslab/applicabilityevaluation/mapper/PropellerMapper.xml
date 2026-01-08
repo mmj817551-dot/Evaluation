@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE mapper
+        PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.wslab.applicabilityevaluation.mapper.PropellerMapper">
+    <resultMap id="PropellerMap" type="com.wslab.applicabilityevaluation.model.po.Propeller">
+        <!-- 主键字段映射 -->
+        <id property="id" column="id"/>
+        <result property="model" column="螺旋桨型号"/>
+        <result property="price" column="螺旋桨价格"/>
+        <result property="propulsionType" column="螺旋桨推进类型"/>
+        <result property="material" column="螺旋桨材质"/>
+        <result property="diameter" column="螺旋桨直径"/>
+        <result property="bladeCount" column="螺旋桨叶片数"/>
+        <result property="bladeAngle" column="螺旋桨叶片角度"/>
+        <result property="thrust" column="螺旋桨推力"/>
+        <result property="efficiency" column="螺旋桨效率"/>
+        <result property="weight" column="螺旋桨重量"/>
+        <result property="antiCorrosion" column="螺旋桨防腐处理"/>
+        <result property="maintenancePeriod" column="维护周期"/>
+        <result property="vibrationLevel" column="振动等级"/>
+        <result property="temperatureRange" column="工作温度范围"/>
+        <result property="applicableWaterArea" column="适用水域"/>
+    </resultMap>
+
+    <!-- 查询所有 Propeller 记录 -->
+    <select id="findAll" resultMap="PropellerMap">
+        SELECT * FROM propeller
+    </select>
+
+    <!-- 查询所有螺旋桨的ID -->
+    <select id="getAllIds" resultType="java.lang.Integer">
+        SELECT id FROM propeller
+    </select>
+
+    <!-- 查询特定的 Propeller 记录 -->
+    <select id="findById" resultMap="PropellerMap">
+        SELECT * FROM propeller WHERE id = #{id}
+    </select>
+
+    <!-- 插入新的螺旋桨 -->
+    <insert id="insert" parameterType="com.wslab.applicabilityevaluation.model.po.Propeller" useGeneratedKeys="true" keyProperty="id">
+        INSERT INTO propeller (螺旋桨型号, 螺旋桨价格, 螺旋桨推进类型, 螺旋桨材质, 螺旋桨直径, 螺旋桨叶片数, 螺旋桨叶片角度, 螺旋桨推力, 螺旋桨效率, 螺旋桨重量, 螺旋桨防腐处理, 维护周期, 振动等级, 工作温度范围, 适用水域)
+        VALUES (#{model}, #{price}, #{propulsionType}, #{material}, #{diameter}, #{bladeCount}, #{bladeAngle}, #{thrust}, #{efficiency}, #{weight}, #{antiCorrosion}, #{maintenancePeriod}, #{vibrationLevel}, #{temperatureRange}, #{applicableWaterArea})
+    </insert>
+
+    <!-- 更新螺旋桨 -->
+    <update id="update" parameterType="com.wslab.applicabilityevaluation.model.po.Propeller">
+        UPDATE propeller
+        <set>
+            <if test="model != null">螺旋桨型号 = #{model},</if>
+            <if test="price != null">螺旋桨价格 = #{price},</if>
+            <if test="propulsionType != null">螺旋桨推进类型 = #{propulsionType},</if>
+            <if test="material != null">螺旋桨材质 = #{material},</if>
+            <if test="diameter != null">螺旋桨直径 = #{diameter},</if>
+            <if test="bladeCount != null">螺旋桨叶片数 = #{bladeCount},</if>
+            <if test="bladeAngle != null">螺旋桨叶片角度 = #{bladeAngle},</if>
+            <if test="thrust != null">螺旋桨推力 = #{thrust},</if>
+            <if test="efficiency != null">螺旋桨效率 = #{efficiency},</if>
+            <if test="weight != null">螺旋桨重量 = #{weight},</if>
+            <if test="antiCorrosion != null">螺旋桨防腐处理 = #{antiCorrosion},</if>
+            <if test="maintenancePeriod != null">维护周期 = #{maintenancePeriod},</if>
+            <if test="vibrationLevel != null">振动等级 = #{vibrationLevel},</if>
+            <if test="temperatureRange != null">工作温度范围 = #{temperatureRange},</if>
+            <if test="applicableWaterArea != null">适用水域 = #{applicableWaterArea}</if>
+        </set>
+        WHERE id = #{id}
+    </update>
+
+    <!-- 删除螺旋桨 -->
+    <delete id="delete" parameterType="long">
+        DELETE FROM propeller WHERE id = #{id}
+    </delete>
+
+    <!-- 批量插入螺旋桨 -->
+    <insert id="batchInsert" parameterType="list">
+        INSERT INTO propeller (螺旋桨型号, 螺旋桨价格, 螺旋桨推进类型, 螺旋桨材质, 螺旋桨直径, 螺旋桨叶片数, 螺旋桨叶片角度, 螺旋桨推力, 螺旋桨效率, 螺旋桨重量, 螺旋桨防腐处理, 维护周期, 振动等级, 工作温度范围, 适用水域)
+        VALUES
+        <foreach collection="list" item="item" separator=",">
+            (#{item.model}, #{item.price}, #{item.propulsionType}, #{item.material}, #{item.diameter}, #{item.bladeCount}, #{item.bladeAngle}, #{item.thrust}, #{item.efficiency}, #{item.weight}, #{item.antiCorrosion}, #{item.maintenancePeriod}, #{item.vibrationLevel}, #{item.temperatureRange}, #{item.applicableWaterArea})
+        </foreach>
+    </insert>
+
+</mapper>

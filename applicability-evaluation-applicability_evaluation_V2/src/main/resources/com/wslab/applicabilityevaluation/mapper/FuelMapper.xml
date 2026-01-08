@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE mapper
+        PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.wslab.applicabilityevaluation.mapper.FuelMapper">
+    <!-- 映射 Fuel 对象的字段与数据库列的关系 -->
+    <resultMap id="BaseResultMap" type="com.wslab.applicabilityevaluation.model.po.Fuel">
+        <result property="fuelType" column="fuel_type"/>
+        <result property="fuelPrice" column="fuel_price"/>
+        <result property="newShipRatio" column="newShipRatio"/>
+        <result property="annualGrowthRate" column="annualGrowthRate"/>
+    </resultMap>
+    <!-- 查询所有 Fuel 记录 -->
+    <select id="findAll" resultMap="BaseResultMap">
+        SELECT * FROM fuel
+    </select>
+    <!-- 根据燃料类型查询燃料价格 -->
+    <select id="findFuelByType" resultType="double">
+        SELECT fuel_price FROM fuel WHERE fuel_type = #{fuelType}
+    </select>
+</mapper>

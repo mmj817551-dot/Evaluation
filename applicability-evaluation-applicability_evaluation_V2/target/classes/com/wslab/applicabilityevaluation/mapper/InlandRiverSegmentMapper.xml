@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper
+        PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.wslab.applicabilityevaluation.mapper.InlandRiverSegmentMapper">
+
+    <resultMap id="BaseResultMap" type="com.wslab.applicabilityevaluation.model.po.InlandRiverSegment">
+            <id property="id" column="id" jdbcType="INTEGER"/>
+            <result property="segmentName" column="segmentName" jdbcType="VARCHAR"/>
+            <result property="segmentPorts" column="segmentPorts" jdbcType="VARCHAR"/>
+            <result property="segmentLength" column="segmentLength" jdbcType="INTEGER"/>
+            <result property="segmentComplexity" column="segmentComplexity" jdbcType="VARCHAR"/>
+            <result property="coastalEmissionLevel" column="coastalEmissionLevel" jdbcType="VARCHAR"/>
+            <result property="averageDepth" column="averageDepth" jdbcType="DOUBLE"/>
+            <result property="maxDepth" column="maxDepth" jdbcType="DOUBLE"/>
+            <result property="minDepth" column="minDepth" jdbcType="DOUBLE"/>
+            <result property="averageWidth" column="averageWidth" jdbcType="DOUBLE"/>
+            <result property="maxWidth" column="maxWidth" jdbcType="DOUBLE"/>
+            <result property="minWidth" column="minWidth" jdbcType="DOUBLE"/>
+            <result property="applicableShipTonnage" column="applicableShipTonnage" jdbcType="VARCHAR"/>
+            <result property="belongingWaterSystem" column="belongingWaterSystem" jdbcType="VARCHAR"/>
+    </resultMap>
+
+    <sql id="Base_Column_List">
+        id,segmentName,segmentPorts,segmentLength,
+        segmentComplexity,coastalEmissionLevel,averageDepth,
+        maxDepth,minDepth,averageWidth,
+        maxWidth,minWidth,applicableShipTonnage,
+        belongingWaterSystem
+    </sql>
+</mapper>

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE mapper
+        PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.wslab.applicabilityevaluation.mapper.EvaluationResultMapper">
+    <!-- 映射 EvaluationResult 对象的字段与数据库列的关系 -->
+    <resultMap id="BaseResultMap" type="com.wslab.applicabilityevaluation.model.po.EvaluationResult">
+        <result property="id" column="id"/>
+        <result property="economicValue" column="economic_value"/>
+        <result property="emissionValue" column="emission_value"/>
+        <result property="safetyValue" column="safety_value"/>
+        <result property="fuelAvailabilityValue" column="fuel_availability_value"/>
+        <result property="technologyMaturityValue" column="technology_maturity_value"/>
+    </resultMap>
+    <!-- 将评估结果保存到数据库中 -->
+    <insert id="save" useGeneratedKeys="false">
+        INSERT INTO evaluation_result (id, economic_value, emission_value, safety_value, fuel_availability_value, technology_maturity_value)
+        VALUES (#{id}, #{economicValue}, #{emissionValue}, #{safetyValue}, #{fuelAvailabilityValue}, #{technologyMaturityValue})
+    </insert>
+    <!-- 获取所有存储的评估结果 -->
+    <select id="findAll" resultMap="BaseResultMap">
+        SELECT * FROM evaluation_result
+    </select>
+    <insert id="saveBatch" parameterType="list">
+        INSERT INTO evaluation_result (id, economic_value, emission_value, safety_value, fuel_availability_value, technology_maturity_value)
+        VALUES
+        <foreach collection="list" item="result" separator=",">
+            (#{result.id}, #{result.economicValue}, #{result.emissionValue}, #{result.safetyValue}, #{result.fuelAvailabilityValue}, #{result.technologyMaturityValue})
+        </foreach>
+    </insert>
+    <!-- 判断表格是否为空 -->
+    <select id="isEmpty" resultType="boolean">
+        SELECT CASE WHEN COUNT(*) = 0 THEN TRUE ELSE FALSE END
+        FROM evaluation_result
+    </select>
+    <!-- 清空表数据 -->
+    <delete id="deleteAll">
+        DELETE FROM evaluation_result
+    </delete>
+</mapper>

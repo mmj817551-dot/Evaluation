@@ -1,0 +1,41 @@
+﻿<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE mapper
+        PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+
+<mapper namespace="com.wslab.applicabilityevaluation.mapper.IndividualResultMapper">
+    <!-- 映射 Individual 对象的字段与数据库列的关系 -->
+    <resultMap id="IndividualResultMapper" type="com.wslab.applicabilityevaluation.model.dto.Individual">
+        <result property="id" column="id" javaType="java.lang.String"/>
+        <result property="economicValue" column="economic_value"/>
+        <result property="emissionValue" column="emission_value"/>
+        <result property="safetyValue" column="safety_value"/>
+        <result property="fuelAvailabilityValue" column="fuel_availability_value"/>
+        <result property="technologyMaturityValue" column="technology_maturity_value"/>
+    </resultMap>
+    <!-- 插入 NSGA-II 优化结果记录 -->
+    <insert id="save" useGeneratedKeys="false">
+        INSERT INTO nsga2_result (id, economic_value, emission_value, safety_value, fuel_availability_value, technology_maturity_value)
+        VALUES (#{id}, #{economicValue}, #{emissionValue}, #{safetyValue}, #{fuelAvailabilityValue}, #{technologyMaturityValue})
+    </insert>
+    <!-- 查询所有 NSGA-II 结果 -->
+    <select id="findAll" resultType="com.wslab.applicabilityevaluation.model.dto.Individual">
+        SELECT id, economic_value, emission_value, safety_value, fuel_availability_value, technology_maturity_value
+        FROM nsga2_result
+    </select>
+    <insert id="saveBatch" parameterType="list">
+        INSERT INTO nsga2_result (id, economic_value, emission_value, safety_value, fuel_availability_value, technology_maturity_value)
+        VALUES
+        <foreach collection="list" item="result" separator=",">
+            (#{result.id}, #{result.economicValue}, #{result.emissionValue}, #{result.safetyValue}, #{result.fuelAvailabilityValue}, #{result.technologyMaturityValue})
+        </foreach>
+    </insert>
+    <delete id="deleteAll">
+        DELETE FROM nsga2_result;
+    </delete>
+    <!-- 判断表格是否为空 -->
+    <select id="isEmpty" resultType="boolean">
+        SELECT CASE WHEN COUNT(*) = 0 THEN TRUE ELSE FALSE END
+        FROM nsga2_result
+    </select>
+</mapper>

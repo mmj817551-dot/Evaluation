@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper
+        PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.wslab.applicabilityevaluation.mapper.GrankShaftMapper">
+
+    <resultMap id="BaseResultMap" type="com.wslab.applicabilityevaluation.model.po.GrankShaft">
+            <id property="id" column="id" jdbcType="INTEGER"/>
+            <result property="model" column="model" jdbcType="VARCHAR"/>
+            <result property="price" column="price" jdbcType="DOUBLE"/>
+            <result property="length" column="length" jdbcType="DOUBLE"/>
+            <result property="diameter" column="diameter" jdbcType="DOUBLE"/>
+            <result property="material" column="material" jdbcType="VARCHAR"/>
+            <result property="maxTorque" column="maxTorque" jdbcType="DOUBLE"/>
+            <result property="fatigueLife" column="fatigueLife" jdbcType="DOUBLE"/>
+            <result property="weight" column="weight" jdbcType="DOUBLE"/>
+            <result property="antiCorrosion" column="antiCorrosion" jdbcType="VARCHAR"/>
+            <result property="maintenancePeriod" column="maintenancePeriod" jdbcType="DOUBLE"/>
+            <result property="vibrationLevel" column="vibrationLevel" jdbcType="VARCHAR"/>
+            <result property="temperatureRange" column="temperatureRange" jdbcType="VARCHAR"/>
+            <result property="applicableWaterArea" column="applicableWaterArea" jdbcType="VARCHAR"/>
+            <result property="maintenancePrice" column="maintenancePrice" jdbcType="DOUBLE"/>
+            <result property="applicableShipType" column="applicableShipType" jdbcType="VARCHAR"/>
+            <result property="mainEnginePower" column="mainEnginePower" jdbcType="DOUBLE"/>
+            <result property="speed" column="speed" jdbcType="DOUBLE"/>
+            <result property="manufacturer" column="manufacturer" jdbcType="VARCHAR"/>
+    </resultMap>
+
+    <sql id="Base_Column_List">
+        id,model,price,
+        length,diameter,material,
+        maxTorque,fatigueLife,weight,
+        antiCorrosion,maintenancePeriod,vibrationLevel,
+        temperatureRange,applicableWaterArea,maintenancePrice,
+        applicableShipType,mainEnginePower,speed,
+        manufacturer
+    </sql>
+</mapper>

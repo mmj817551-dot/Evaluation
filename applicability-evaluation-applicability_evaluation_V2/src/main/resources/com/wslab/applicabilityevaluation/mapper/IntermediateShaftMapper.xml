@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper
+        PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.wslab.applicabilityevaluation.mapper.IntermediateShaftMapper">
+
+    <resultMap id="BaseResultMap" type="com.wslab.applicabilityevaluation.model.po.IntermediateShaft">
+            <id property="id" column="id" jdbcType="INTEGER"/>
+            <result property="model" column="model" jdbcType="VARCHAR"/>
+            <result property="diameter" column="diameter" jdbcType="DOUBLE"/>
+            <result property="length" column="length" jdbcType="DOUBLE"/>
+            <result property="material" column="material" jdbcType="VARCHAR"/>
+            <result property="maxTorque" column="maxTorque" jdbcType="DOUBLE"/>
+            <result property="speed" column="speed" jdbcType="DOUBLE"/>
+            <result property="journalDiameter" column="journalDiameter" jdbcType="DOUBLE"/>
+            <result property="flangeSpecification" column="flangeSpecification" jdbcType="VARCHAR"/>
+            <result property="keySlotAndKey" column="keySlotAndKey" jdbcType="VARCHAR"/>
+            <result property="surfaceRoughness" column="surfaceRoughness" jdbcType="VARCHAR"/>
+            <result property="runout" column="runout" jdbcType="DOUBLE"/>
+            <result property="cylindricity" column="cylindricity" jdbcType="DOUBLE"/>
+            <result property="roundness" column="roundness" jdbcType="DOUBLE"/>
+            <result property="durability" column="durability" jdbcType="DOUBLE"/>
+            <result property="noiseLevel" column="noiseLevel" jdbcType="DOUBLE"/>
+            <result property="vibrationLevel" column="vibrationLevel" jdbcType="VARCHAR"/>
+            <result property="temperatureRange" column="temperatureRange" jdbcType="VARCHAR"/>
+            <result property="maintenancePeriod" column="maintenancePeriod" jdbcType="DOUBLE"/>
+            <result property="applicableWaterArea" column="applicableWaterArea" jdbcType="VARCHAR"/>
+            <result property="maintenancePrice" column="maintenancePrice" jdbcType="DOUBLE"/>
+            <result property="applicablePowerSystem" column="applicablePowerSystem" jdbcType="VARCHAR"/>
+            <result property="inputPower" column="inputPower" jdbcType="DOUBLE"/>
+            <result property="outputPower" column="outputPower" jdbcType="DOUBLE"/>
+            <result property="transmissionRatio" column="transmissionRatio" jdbcType="VARCHAR"/>
+            <result property="weight" column="weight" jdbcType="DOUBLE"/>
+            <result property="lubricationMethod" column="lubricationMethod" jdbcType="VARCHAR"/>
+            <result property="connectionMethod" column="connectionMethod" jdbcType="VARCHAR"/>
+            <result property="protectiveMeasures" column="protectiveMeasures" jdbcType="VARCHAR"/>
+            <result property="certificationAndStandards" column="certificationAndStandards" jdbcType="VARCHAR"/>
+            <result property="price" column="price" jdbcType="DOUBLE"/>
+            <result property="manufacturer" column="manufacturer" jdbcType="VARCHAR"/>
+    </resultMap>
+
+    <sql id="Base_Column_List">
+        id,model,diameter,
+        length,material,maxTorque,
+        speed,journalDiameter,flangeSpecification,
+        keySlotAndKey,surfaceRoughness,runout,
+        cylindricity,roundness,durability,
+        noiseLevel,vibrationLevel,temperatureRange,
+        maintenancePeriod,applicableWaterArea,maintenancePrice,
+        applicablePowerSystem,inputPower,outputPower,
+        transmissionRatio,weight,lubricationMethod,
+        connectionMethod,protectiveMeasures,certificationAndStandards,
+        price,manufacturer
+    </sql>
+</mapper>

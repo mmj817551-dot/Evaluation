@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE mapper
+        PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.wslab.applicabilityevaluation.mapper.PowerUnitMapper">
+    <resultMap id="BaseResultMap" type="com.wslab.applicabilityevaluation.model.po.Powerunit">
+        <id property="id" column="id" jdbcType="INTEGER"/>
+        <result property="powerType" column="动力类别" jdbcType="VARCHAR"/>
+        <result property="model" column="动力单元型号" jdbcType="VARCHAR"/>
+        <result property="price" column="动力单元价格" jdbcType="DECIMAL"/>
+        <result property="ratedPower" column="额定功率" jdbcType="DECIMAL"/>
+        <result property="minConsumption" column="最低消耗" jdbcType="DECIMAL"/>
+        <result property="discountRate" column="折价率" jdbcType="DECIMAL"/>
+        <result property="fuelPrice" column="燃料价格" jdbcType="DECIMAL"/>
+        <result property="failureRate" column="故障率" jdbcType="DECIMAL"/>
+        <result property="length" column="长" jdbcType="INTEGER"/>
+        <result property="width" column="宽" jdbcType="INTEGER"/>
+        <result property="height" column="高" jdbcType="INTEGER"/>
+        <result property="weight" column="质量" jdbcType="DECIMAL"/>
+        <result property="overhaulPeriod" column="大修期" jdbcType="INTEGER"/>
+        <result property="majorOverhaulPrice" column="大修价格" jdbcType="DECIMAL"/>
+        <result property="minorOverhaulPrice" column="小修价格" jdbcType="DECIMAL"/>
+        <result property="maturity" column="成熟度" jdbcType="DECIMAL"/>
+        <result property="carbonConversionFactor" column="碳转换系数" jdbcType="DECIMAL"/>
+        <result property="serviceLife" column="使用年限" jdbcType="INTEGER"/>
+        <result property="applicableWaterArea" column="适用水域" jdbcType="VARCHAR"/>
+        <result property="fuelType" column="燃料类型" jdbcType="VARCHAR"/>
+        <result property="fuelQuantity" column="燃料数量" jdbcType="VARCHAR"/>
+        <result property="applicableShipType" column="适用船型" jdbcType="VARCHAR"/>
+        <result property="applicableShipTonnage" column="适用船型吨位" jdbcType="VARCHAR"/>
+        <result property="numEngines" column="主机数量" jdbcType="VARCHAR"/>
+        <result property="powerSystem" column="动力系统" jdbcType="VARCHAR"/>
+    </resultMap>
+    <!-- 查询所有 Powerunit 记录 -->
+    <select id="findAll" resultMap="BaseResultMap">
+        SELECT * FROM powerunit
+    </select>
+    <!-- 查询特定的 Powerunit 记录 -->
+    <select id="findById" resultMap="BaseResultMap">
+        SELECT * FROM powerunit WHERE id = #{id}
+    </select>
+    <!-- 查询所有动力单元的ID -->
+    <select id="getAllIds" resultType="java.lang.Integer">
+        SELECT id FROM powerunit
+    </select>
+
+    <!-- 插入新动力单元 -->
+    <insert id="insert" parameterType="com.wslab.applicabilityevaluation.model.po.Powerunit" useGeneratedKeys="true" keyProperty="id">
+        INSERT INTO powerunit(
+            动力类别, 动力单元型号, 动力单元价格, 额定功率, 最低消耗, 折价率, 燃料价格, 故障率, 长, 宽, 高, 质量,
+            大修期, 大修价格, 小修价格, 成熟度, 碳转换系数, 使用年限, 适用水域, 燃料类型, 燃料数量,
+            适用船型, 适用船型吨位, 主机数量, 动力系统
+        )
+        VALUES(
+                  #{powerType}, #{model}, #{price}, #{ratedPower}, #{minConsumption}, #{discountRate}, #{fuelPrice}, #{failureRate},
+                  #{length}, #{width}, #{height}, #{weight}, #{overhaulPeriod}, #{majorOverhaulPrice}, #{minorOverhaulPrice},
+                  #{maturity}, #{carbonConversionFactor}, #{serviceLife}, #{applicableWaterArea}, #{fuelType}, #{fuelQuantity},
+                  #{applicableShipType}, #{applicableShipTonnage}, #{numEngines}, #{powerSystem}
+              )
+    </insert>
+
+    <!-- 批量插入新动力单元 -->
+    <insert id="batchInsert" parameterType="list">
+        INSERT INTO powerunit(
+        动力类别, 动力单元型号, 动力单元价格, 额定功率, 最低消耗, 折价率, 燃料价格, 故障率, 长, 宽, 高, 质量,
+        大修期, 大修价格, 小修价格, 成熟度, 碳转换系数, 使用年限, 适用水域, 燃料类型, 燃料数量,
+        适用船型, 适用船型吨位, 主机数量, 动力系统
+        )
+        VALUES
+        <foreach collection="list" item="item" index="index" separator=",">
+            (
+            #{item.powerType}, #{item.model}, #{item.price}, #{item.ratedPower}, #{item.minConsumption}, #{item.discountRate},
+            #{item.fuelPrice}, #{item.failureRate}, #{item.length}, #{item.width}, #{item.height}, #{item.weight},
+            #{item.overhaulPeriod}, #{item.majorOverhaulPrice}, #{item.minorOverhaulPrice}, #{item.maturity},
+            #{item.carbonConversionFactor}, #{item.serviceLife}, #{item.applicableWaterArea}, #{item.fuelType},
+            #{item.fuelQuantity}, #{item.applicableShipType}, #{item.applicableShipTonnage}, #{item.numEngines},
+            #{item.powerSystem}
+            )
+        </foreach>
+    </insert>
+    <!-- 更新动力单元 -->
+    <update id="update" parameterType="com.wslab.applicabilityevaluation.model.po.Powerunit">
+        UPDATE powerunit
+        <set>
+            <if test="powerType != null">动力类别 = #{powerType},</if>
+            <if test="model != null">动力单元型号 = #{model},</if>
+            <if test="price != null">动力单元价格 = #{price},</if>
+            <if test="ratedPower != null">额定功率 = #{ratedPower},</if>
+            <if test="minConsumption != null">最低消耗 = #{minConsumption},</if>
+            <if test="discountRate != null">折价率 = #{discountRate},</if>
+            <if test="fuelPrice != null">燃料价格 = #{fuelPrice},</if>
+            <if test="failureRate != null">故障率 = #{failureRate},</if>
+            <if test="length != null">长 = #{length},</if>
+            <if test="width != null">宽 = #{width},</if>
+            <if test="height != null">高 = #{height},</if>
+            <if test="weight != null">质量 = #{weight},</if>
+            <if test="overhaulPeriod != null">大修期 = #{overhaulPeriod},</if>
+            <if test="majorOverhaulPrice != null">大修价格 = #{majorOverhaulPrice},</if>
+            <if test="minorOverhaulPrice != null">小修价格 = #{minorOverhaulPrice},</if>
+            <if test="maturity != null">成熟度 = #{maturity},</if>
+            <if test="carbonConversionFactor != null">碳转换系数 = #{carbonConversionFactor},</if>
+            <if test="serviceLife != null">使用年限 = #{serviceLife},</if>
+            <if test="applicableWaterArea != null">适用水域 = #{applicableWaterArea},</if>
+            <if test="fuelType != null">燃料类型 = #{fuelType},</if>
+            <if test="fuelQuantity != null">燃料数量 = #{fuelQuantity},</if>
+            <if test="applicableShipType != null">适用船型 = #{applicableShipType},</if>
+            <if test="applicableShipTonnage != null">适用船型吨位 = #{applicableShipTonnage},</if>
+            <if test="numEngines != null">主机数量 = #{numEngines},</if>
+            <if test="powerSystem != null">动力系统 = #{powerSystem},</if>
+        </set>
+        WHERE id = #{id}
+    </update>
+
+    <!-- 删除动力单元 -->
+    <delete id="delete" parameterType="long">
+        DELETE FROM powerunit WHERE id = #{id}
+    </delete>
+
+</mapper>

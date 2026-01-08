@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE mapper
+        PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.wslab.applicabilityevaluation.mapper.ParameterMapper">
+    <!-- 定义结果映射，将数据库列映射到 Parameters 对象的属性 -->
+    <resultMap id="ParameterMap" type="com.wslab.applicabilityevaluation.model.po.Parameters">
+        <result property="waterArea" column="水域"/>
+        <result property="shipType" column="船型"/>
+        <result property="shipTonnage" column="船型吨位"/>
+        <result property="deadWeightTonnage" column="载重吨位"/>
+        <result property="ecaRegion" column="ECARegion"/>
+        <result property="waterSystem" column="水系"/>
+        <result property="segment" column="航段"/>
+        <result property="minSpeedRequirement" column="最低航速要求"/>
+    </resultMap>
+    <!-- 查询所有 Parameters 记录 -->
+    <select id="findAll" resultMap="ParameterMap">
+        SELECT * FROM parameters
+    </select>
+    <!-- 插入新的 Parameters 记录 -->
+    <insert id="insertParameter" useGeneratedKeys="true" keyProperty="id">
+        INSERT INTO parameters (水域, 船型, 船型吨位, 载重吨位,ECARegion,水系,航段, 最低航速要求)
+        VALUES (#{waterArea}, #{shipType}, #{shipTonnage}, #{deadWeightTonnage},#{ecaRegion},#{waterSystem},#{segment},#{minSpeedRequirement})
+    </insert>
+    <!-- 清空 Parameters 表 -->
+    <delete id="clearParameters">
+        DELETE FROM parameters;
+    </delete>
+    <!-- 重置 AUTO_INCREMENT 值 -->
+    <update id="resetAutoIncrement">
+        ALTER TABLE parameters AUTO_INCREMENT = 1;
+    </update>
+    <!-- 判断表格是否为空 -->
+    <select id="isEmpty" resultType="boolean">
+        SELECT CASE WHEN COUNT(*) = 0 THEN TRUE ELSE FALSE END
+        FROM parameters
+    </select>
+    <!-- 根据 ID 查找 Parameters 记录 -->
+    <select id="findById" resultMap="ParameterMap">
+        SELECT * FROM parameters WHERE id = #{id}
+    </select>
+    <!-- 根据 ID 删除 Parameters 记录 -->
+    <delete id="deleteById">
+        DELETE FROM parameters WHERE id = #{id}
+    </delete>
+    <!-- 更新 Parameters 记录 -->
+    <update id="updateParameter">
+        UPDATE parameters
+        SET 水域 = #{waterArea},
+            船型 = #{shipType},
+            船型吨位 = #{shipTonnage},
+            载重吨位 = #{deadWeightTonnage},
+            ECARegion = #{ecaRegion},
+            水系 = #{waterSystem},
+            航段 = #{segment},
+            最低航速要求 = #{minSpeedRequirement}
+        WHERE id = #{id}
+    </update>
+</mapper>

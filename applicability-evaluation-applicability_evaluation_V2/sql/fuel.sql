@@ -1,0 +1,9 @@
+INSERT INTO applicability_evaluation_data.fuel (id, fuel_type, fuel_price) VALUES (1, '柴油', 6000.00);
+INSERT INTO applicability_evaluation_data.fuel (id, fuel_type, fuel_price) VALUES (2, 'lng', 5000.00);
+INSERT INTO applicability_evaluation_data.fuel (id, fuel_type, fuel_price) VALUES (3, '甲醇', 4000.00);
+INSERT INTO applicability_evaluation_data.fuel (id, fuel_type, fuel_price) VALUES (4, '氨', 4500.00);
+INSERT INTO applicability_evaluation_data.fuel (id, fuel_type, fuel_price) VALUES (5, '', 8000.00);
+INSERT INTO applicability_evaluation_data.fuel (id, fuel_type, fuel_price) VALUES (6, '电力柴油混动', 7500.00);
+INSERT INTO applicability_evaluation_data.fuel (id, fuel_type, fuel_price) VALUES (7, '液化天然气柴油混动', 5500.00);
+INSERT INTO applicability_evaluation_data.fuel (id, fuel_type, fuel_price) VALUES (8, '氢燃料电池电力混动', 8500.00);
+INSERT INTO applicability_evaluation_data.fuel (id, fuel_type, fuel_price) VALUES (9, '磷酸铁锂电池', 9000.00);

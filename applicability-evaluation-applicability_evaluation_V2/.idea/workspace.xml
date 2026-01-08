@@ -1,0 +1,383 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="addfb81d-2b23-4b60-8826-7e3502f0087d" name="更改" comment="适用性评估系统-初始化代码">
+      <change afterPath="$PROJECT_DIR$/.idea/shelf/_2025_11_12_9_59____.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/shelf/在进行签出之前于_2025_11_12_上午9_59_取消提交了更改_[更改]/shelved.patch" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/shelf/在进行签出之前于_2025_11_12_上午9_59_取消提交了更改_[更改]1/shelved.patch" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/logs/2025-11-12/0-application.log" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/wslab/applicabilityevaluation/service/EconomicEvaluationService.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/wslab/applicabilityevaluation/service/EconomicEvaluationService.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/wslab/applicabilityevaluation/service/impl/EconomicEvaluationServiceImpl.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/wslab/applicabilityevaluation/service/impl/EconomicEvaluationServiceImpl.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/wslab/applicabilityevaluation/service/impl/EvaluationServiceImpl.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/wslab/applicabilityevaluation/service/impl/EvaluationServiceImpl.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/wslab/applicabilityevaluation/service/impl/SafetyEvaluationServiceImpl.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/wslab/applicabilityevaluation/service/impl/SafetyEvaluationServiceImpl.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/wslab/applicabilityevaluation/service/impl/TechnologyMaturityEvaluationServiceImpl.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/wslab/applicabilityevaluation/service/impl/TechnologyMaturityEvaluationServiceImpl.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/wslab/applicabilityevaluation/util/FitnessEvaluator.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/wslab/applicabilityevaluation/util/FitnessEvaluator.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/wslab/applicabilityevaluation/service/EconomicEvaluationService.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/wslab/applicabilityevaluation/service/EconomicEvaluationService.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/wslab/applicabilityevaluation/service/impl/EconomicEvaluationServiceImpl.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/wslab/applicabilityevaluation/service/impl/EconomicEvaluationServiceImpl.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/wslab/applicabilityevaluation/service/impl/EvaluationServiceImpl.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/wslab/applicabilityevaluation/service/impl/EvaluationServiceImpl.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/wslab/applicabilityevaluation/service/impl/TechnologyMaturityEvaluationServiceImpl.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/wslab/applicabilityevaluation/service/impl/TechnologyMaturityEvaluationServiceImpl.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/com/wslab/applicabilityevaluation/util/FitnessEvaluator.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/com/wslab/applicabilityevaluation/util/FitnessEvaluator.class" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="spring-beans.schema" />
+        <option value="com.intellij.jpb.JpaEntity" />
+        <option value="JUnit5 Test Class" />
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_BRANCH_BY_REPOSITORY">
+      <map>
+        <entry key="$PROJECT_DIR$" value="applicability_evaluation" />
+      </map>
+    </option>
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="MavenImportPreferences">
+    <option name="generalSettings">
+      <MavenGeneralSettings>
+        <option name="customMavenHome" value="D:\code\JAVA\Maven\apache-maven-3.9.9" />
+        <option name="mavenHomeTypeForPersistence" value="CUSTOM" />
+        <option name="userSettingsFile" value="D:\code\JAVA\Maven\apache-maven-3.9.9\conf\settings.xml" />
+      </MavenGeneralSettings>
+    </option>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 8
+}</component>
+  <component name="ProjectId" id="2ky0C6SOiXJpFXW0Q8Iw4sFFaVx" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ASKED_ADD_EXTERNAL_FILES": "true",
+    "JUnit.GearboxNewServiceTest.testQueryById.executor": "Run",
+    "JUnit.GrankShaftServiceTest.testQueryById.executor": "Run",
+    "JUnit.InlandRiverSegmentServiceTest.testQueryById.executor": "Run",
+    "JUnit.IntermediateShaftServiceTest.testQueryById.executor": "Run",
+    "JUnit.MybatisPlusSampleTest.testInsert.executor": "Run",
+    "JUnit.PropellerMapperTest.testInsert.executor": "Run",
+    "JUnit.PropellerNewServiceTest.testQueryById.executor": "Run",
+    "JUnit.SternShaftServiceTest.testQueryById.executor": "Run",
+    "JUnit.UserSampleTest.testInsert.executor": "Run",
+    "JUnit.UserSampleTest.testMapperInjection.executor": "Run",
+    "JUnit.UserServiceTest.test.executor": "Run",
+    "JUnit.UserServiceTest.userRegister.executor": "Run",
+    "JUnit.Usertest.test.executor": "Run",
+    "Maven.applicability-evaluation [clean].executor": "Run",
+    "Maven.applicability-evaluation [install].executor": "Run",
+    "Maven.applicability-evaluation [org.apache.maven.plugins:maven-clean-plugin:3.3.2:clean].executor": "Run",
+    "Maven.applicability-evaluation [org.apache.maven.plugins:maven-install-plugin:3.1.1:install].executor": "Run",
+    "Maven.applicability-evaluation [package].executor": "Run",
+    "Maven.applicability-evaluation [validate].executor": "Run",
+    "RequestMappingsPanelOrder0": "0",
+    "RequestMappingsPanelOrder1": "1",
+    "RequestMappingsPanelWidth0": "75",
+    "RequestMappingsPanelWidth1": "75",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
+    "Spring Boot.ApplicabilityEvaluationApplication.executor": "Run",
+    "com.intellij.testIntegration.createTest.CreateTestDialog.defaultLibrary": "JUnit5",
+    "com.intellij.testIntegration.createTest.CreateTestDialog.defaultLibrarySuperClass.JUnit5": "",
+    "database.data.extractors.current.export.id": "SQL 插入",
+    "git-widget-placeholder": "applicability__evaluation__V2",
+    "ignore.virus.scanning.warn.message": "true",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "D:/software/IDEA/tongyi-jetbrains-latest.zip",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "project.structure.last.edited": "SDK",
+    "project.structure.proportion": "0.15",
+    "project.structure.side.proportion": "0.2413793",
+    "settings.editor.selected.configurable": "Code Search",
+    "vue.rearranger.settings.migration": "true",
+    "应用程序.ApplicabilityEvaluationApplication.executor": "Run",
+    "应用程序.Main.executor": "Run"
+  },
+  "keyToStringList": {
+    "DatabaseDriversLRU": [
+      "mysql"
+    ]
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="D:\code\JAVA\NSGA2Algorithm\applicability-evaluation\src\main\resources\com\wslab\applicabilityevaluation\mapper" />
+      <recent name="D:\code\JAVA\NSGA2Algorithm\applicability-evaluation\src\main\java\com\wslab\applicabilityevaluation\service" />
+      <recent name="D:\code\JAVA\NSGA2Algorithm\applicability-evaluation\src\main\java\com\wslab\applicabilityevaluation\model\po" />
+      <recent name="D:\code\JAVA\NSGA2Algorithm\applicability-evaluation\src\main\java\com\wslab\applicabilityevaluation\model\entity" />
+      <recent name="D:\code\JAVA\NSGA2Algorithm\applicability-evaluation\src\main\java\com\wslab\applicabilityevaluation\model" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="D:\code\JAVA\NSGA2Algorithm\applicability-evaluation\sql" />
+      <recent name="D:\code\JAVA\NSGA2Algorithm\applicability-evaluation\src\main\resources\com\wslab\applicabilityevaluation\mapper" />
+      <recent name="D:\code\JAVA\NSGA2Algorithm\applicability-evaluation\src\main\java\generator\mapper" />
+      <recent name="D:\code\JAVA\NSGA2Algorithm\applicability-evaluation\src\main\java\com\wslab\applicabilityevaluation\mapper" />
+    </key>
+    <key name="CreateTestDialog.Recents.Supers">
+      <recent name="" />
+    </key>
+    <key name="MoveClassesOrPackagesDialog.RECENTS_KEY">
+      <recent name="com.wslab.applicabilityevaluation.service.impl" />
+      <recent name="com.wslab.applicabilityevaluation.service" />
+      <recent name="com.wslab.applicabilityevaluation.mapper" />
+      <recent name="com.wslab.applicabilityevaluation" />
+    </key>
+    <key name="CreateTestDialog.RecentsKey">
+      <recent name="com.wslab.applicabilityevaluation.service" />
+      <recent name="com.wslab.applicabilityevaluation.service.impl" />
+      <recent name="com.wslab.applicabilityevaluation.mapper" />
+    </key>
+    <key name="CopyClassDialog.RECENTS_KEY">
+      <recent name="com.wslab.applicabilityevaluation.service.impl" />
+      <recent name="com.wslab.applicabilityevaluation.service" />
+      <recent name="com.wslab.applicabilityevaluation.mapper" />
+      <recent name="generator.mapper" />
+      <recent name="com.wslab.applicabilityevaluation.model.po" />
+    </key>
+  </component>
+  <component name="RunAnythingCache">
+    <myKeys>
+      <visibility group="Gradle Tasks" flag="true" />
+      <visibility group="Gradle 任务" flag="true" />
+      <visibility group="Grunt" flag="true" />
+      <visibility group="Gulp" flag="true" />
+      <visibility group="HTTP Requests" flag="true" />
+      <visibility group="HTTP 请求" flag="true" />
+      <visibility group="Maven 目标" flag="true" />
+      <visibility group="Node.js" flag="true" />
+      <visibility group="npm" flag="true" />
+      <visibility group="yarn" flag="true" />
+      <visibility group="最近的项目" flag="true" />
+      <visibility group="运行配置" flag="true" />
+    </myKeys>
+  </component>
+  <component name="RunManager" selected="Spring Boot.ApplicabilityEvaluationApplication">
+    <configuration name="GrankShaftServiceTest.testQueryById" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="applicability-evaluation" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.wslab.applicabilityevaluation.service.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="com.wslab.applicabilityevaluation.service" />
+      <option name="MAIN_CLASS_NAME" value="com.wslab.applicabilityevaluation.service.GrankShaftServiceTest" />
+      <option name="METHOD_NAME" value="testQueryById" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="InlandRiverSegmentServiceTest.testQueryById" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="applicability-evaluation" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.wslab.applicabilityevaluation.service.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="com.wslab.applicabilityevaluation.service" />
+      <option name="MAIN_CLASS_NAME" value="com.wslab.applicabilityevaluation.service.InlandRiverSegmentServiceTest" />
+      <option name="METHOD_NAME" value="testQueryById" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="IntermediateShaftServiceTest.testQueryById" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="applicability-evaluation" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.wslab.applicabilityevaluation.service.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="com.wslab.applicabilityevaluation.service" />
+      <option name="MAIN_CLASS_NAME" value="com.wslab.applicabilityevaluation.service.IntermediateShaftServiceTest" />
+      <option name="METHOD_NAME" value="testQueryById" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="PropellerNewServiceTest.testQueryById" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="applicability-evaluation" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.wslab.applicabilityevaluation.service.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="com.wslab.applicabilityevaluation.service" />
+      <option name="MAIN_CLASS_NAME" value="com.wslab.applicabilityevaluation.service.PropellerNewServiceTest" />
+      <option name="METHOD_NAME" value="testQueryById" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="SternShaftServiceTest.testQueryById" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="applicability-evaluation" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.wslab.applicabilityevaluation.service.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="com.wslab.applicabilityevaluation.service" />
+      <option name="MAIN_CLASS_NAME" value="com.wslab.applicabilityevaluation.service.SternShaftServiceTest" />
+      <option name="METHOD_NAME" value="testQueryById" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="ApplicabilityEvaluationApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <module name="applicability-evaluation" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.wslab.applicabilityevaluation.ApplicabilityEvaluationApplication" />
+      <option name="VM_PARAMETERS" value="-Xms512m -Xmx4096m -XX:+UseG1GC " />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <list>
+      <item itemvalue="JUnit.InlandRiverSegmentServiceTest.testQueryById" />
+      <item itemvalue="JUnit.GrankShaftServiceTest.testQueryById" />
+      <item itemvalue="JUnit.IntermediateShaftServiceTest.testQueryById" />
+      <item itemvalue="JUnit.PropellerNewServiceTest.testQueryById" />
+      <item itemvalue="JUnit.SternShaftServiceTest.testQueryById" />
+      <item itemvalue="Spring Boot.ApplicabilityEvaluationApplication" />
+    </list>
+    <recent_temporary>
+      <list>
+        <item itemvalue="JUnit.SternShaftServiceTest.testQueryById" />
+        <item itemvalue="JUnit.PropellerNewServiceTest.testQueryById" />
+        <item itemvalue="JUnit.IntermediateShaftServiceTest.testQueryById" />
+        <item itemvalue="JUnit.GrankShaftServiceTest.testQueryById" />
+        <item itemvalue="JUnit.InlandRiverSegmentServiceTest.testQueryById" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="应用程序级" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="默认任务">
+      <changelist id="addfb81d-2b23-4b60-8826-7e3502f0087d" name="更改" comment="" />
+      <created>1724240380100</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1724240380100</updated>
+      <workItem from="1724240381151" duration="153206000" />
+      <workItem from="1726714051561" duration="1417000" />
+      <workItem from="1727233453789" duration="335000" />
+      <workItem from="1727233904144" duration="95000" />
+      <workItem from="1727234010349" duration="279000" />
+      <workItem from="1727234310398" duration="65000" />
+      <workItem from="1727234378356" duration="212000" />
+      <workItem from="1727234599394" duration="974000" />
+      <workItem from="1727235980789" duration="695000" />
+      <workItem from="1727236977172" duration="33052000" />
+      <workItem from="1728450954687" duration="10078000" />
+      <workItem from="1728539856139" duration="28506000" />
+      <workItem from="1729143251670" duration="14473000" />
+      <workItem from="1729242210518" duration="88840000" />
+      <workItem from="1729821162289" duration="58196000" />
+      <workItem from="1731459869241" duration="28612000" />
+      <workItem from="1731654647377" duration="12382000" />
+      <workItem from="1731741780586" duration="75332000" />
+      <workItem from="1732256444002" duration="16063000" />
+      <workItem from="1733809608156" duration="17221000" />
+      <workItem from="1734575701896" duration="26248000" />
+      <workItem from="1735526325504" duration="34350000" />
+      <workItem from="1735869815278" duration="8531000" />
+      <workItem from="1735888188823" duration="126253000" />
+      <workItem from="1737014303918" duration="886000" />
+      <workItem from="1739851424047" duration="11055000" />
+      <workItem from="1741594185093" duration="2883000" />
+      <workItem from="1742264676675" duration="749000" />
+      <workItem from="1742266429505" duration="56838000" />
+      <workItem from="1744167614859" duration="8077000" />
+      <workItem from="1744340538439" duration="6149000" />
+      <workItem from="1744598959504" duration="38966000" />
+      <workItem from="1745385622437" duration="18691000" />
+      <workItem from="1746669929969" duration="37991000" />
+      <workItem from="1749131229332" duration="888000" />
+      <workItem from="1749132136791" duration="11072000" />
+      <workItem from="1749882926160" duration="3921000" />
+      <workItem from="1762245433943" duration="9769000" />
+      <workItem from="1762827791270" duration="9898000" />
+    </task>
+    <task id="LOCAL-00001" summary="适用性评估系统-初始化代码">
+      <option name="closed" value="true" />
+      <created>1731636450558</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1731636450558</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <option name="ADD_EXTERNAL_FILES_SILENTLY" value="true" />
+    <MESSAGE value="适用性评估系统-初始化代码" />
+    <option name="LAST_COMMIT_MESSAGE" value="适用性评估系统-初始化代码" />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <breakpoint enabled="true" type="java-exception">
+          <properties class="org.yaml.snakeyaml.error.YAMLException" package="org.yaml.snakeyaml.error" />
+          <option name="timeStamp" value="1" />
+        </breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/main/java/com/wslab/applicabilityevaluation/service/impl/EvaluationServiceImpl.java</url>
+          <line>423</line>
+          <option name="timeStamp" value="19" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/main/java/com/wslab/applicabilityevaluation/service/impl/EvaluationServiceImpl.java</url>
+          <line>425</line>
+          <option name="timeStamp" value="20" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/main/java/com/wslab/applicabilityevaluation/service/impl/EvaluationServiceImpl.java</url>
+          <line>427</line>
+          <option name="timeStamp" value="21" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/main/java/com/wslab/applicabilityevaluation/service/impl/EvaluationServiceImpl.java</url>
+          <line>428</line>
+          <option name="timeStamp" value="22" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
+  </component>
+  <component name="XSLT-Support.FileAssociations.UIState">
+    <expand />
+    <select />
+  </component>
+</project>

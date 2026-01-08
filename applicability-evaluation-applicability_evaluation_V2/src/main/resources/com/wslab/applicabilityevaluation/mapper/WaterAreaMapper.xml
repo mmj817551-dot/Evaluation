@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper
+        PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.wslab.applicabilityevaluation.mapper.WaterAreaMapper">
+
+    <resultMap id="BaseResultMap" type="com.wslab.applicabilityevaluation.model.po.WaterArea">
+            <id property="id" column="id" jdbcType="INTEGER"/>
+            <result property="waterAreaName" column="WaterAreaName" jdbcType="VARCHAR"/>
+            <result property="levelOfNavigationArea" column="LevelOfNavigationArea" jdbcType="VARCHAR"/>
+            <result property="minimumBendingRadiusOfNavigationArea" column="MinimumBendingRadiusOfNavigationArea" jdbcType="DECIMAL"/>
+            <result property="averageWaterDepth" column="AverageWaterDepth" jdbcType="DECIMAL"/>
+            <result property="maximumWaterDepth" column="MaximumWaterDepth" jdbcType="DECIMAL"/>
+            <result property="minimumWaterDepth" column="MinimumWaterDepth" jdbcType="DECIMAL"/>
+            <result property="numberOfIslands" column="NumberOfIslands" jdbcType="INTEGER"/>
+            <result property="waterLength" column="WaterLength" jdbcType="DECIMAL"/>
+            <result property="averageWidth" column="AverageWidth" jdbcType="DECIMAL"/>
+            <result property="maximumWidth" column="MaximumWidth" jdbcType="DECIMAL"/>
+    </resultMap>
+
+    <sql id="Base_Column_List">
+        id,WaterAreaName,LevelOfNavigationArea,
+        MinimumBendingRadiusOfNavigationArea,AverageWaterDepth,MaximumWaterDepth,
+        MinimumWaterDepth,NumberOfIslands,WaterLength,
+        AverageWidth,MaximumWidth
+    </sql>
+</mapper>

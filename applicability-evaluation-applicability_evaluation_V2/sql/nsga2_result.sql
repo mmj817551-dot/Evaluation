@@ -1,0 +1,2 @@
+INSERT INTO applicability_evaluation_data.nsga2_result (id, economic_value, emission_value, safety_value, fuel_availability_value, technology_maturity_value) VALUES ('PU1-GB2-SH5-PR2', 249891789380215.12, 0.00028388663535327613, 100, 100, 100);
+INSERT INTO applicability_evaluation_data.nsga2_result (id, economic_value, emission_value, safety_value, fuel_availability_value, technology_maturity_value) VALUES ('PU3-GB2-SH5-PR2', 405556502195159.94, 0.00014596749769748977, 100, 100, 100);

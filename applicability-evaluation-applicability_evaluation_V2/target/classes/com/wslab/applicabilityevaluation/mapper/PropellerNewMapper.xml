@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper
+        PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.wslab.applicabilityevaluation.mapper.PropellerNewMapper">
+
+    <resultMap id="BaseResultMap" type="com.wslab.applicabilityevaluation.model.po.PropellerNew">
+            <id property="id" column="id" jdbcType="INTEGER"/>
+            <result property="model" column="model" jdbcType="VARCHAR"/>
+            <result property="price" column="price" jdbcType="DOUBLE"/>
+            <result property="propulsionType" column="propulsionType" jdbcType="VARCHAR"/>
+            <result property="material" column="material" jdbcType="VARCHAR"/>
+            <result property="diameter" column="diameter" jdbcType="DOUBLE"/>
+            <result property="bladeCount" column="bladeCount" jdbcType="INTEGER"/>
+            <result property="bladeAngle" column="bladeAngle" jdbcType="VARCHAR"/>
+            <result property="thrust" column="thrust" jdbcType="INTEGER"/>
+            <result property="efficiency" column="efficiency" jdbcType="DOUBLE"/>
+            <result property="weight" column="weight" jdbcType="DOUBLE"/>
+            <result property="antiCorrosion" column="antiCorrosion" jdbcType="VARCHAR"/>
+            <result property="maintenancePeriod" column="maintenancePeriod" jdbcType="INTEGER"/>
+            <result property="vibrationLevel" column="vibrationLevel" jdbcType="VARCHAR"/>
+            <result property="temperatureRange" column="temperatureRange" jdbcType="VARCHAR"/>
+            <result property="applicableWaterArea" column="applicableWaterArea" jdbcType="VARCHAR"/>
+            <result property="maintenancePrice" column="maintenancePrice" jdbcType="DOUBLE"/>
+    </resultMap>
+
+    <sql id="Base_Column_List">
+        id,model,price,
+        propulsionType,material,diameter,
+        bladeCount,bladeAngle,thrust,
+        efficiency,weight,antiCorrosion,
+        maintenancePeriod,vibrationLevel,temperatureRange,
+        applicableWaterArea,maintenancePrice
+    </sql>
+</mapper>

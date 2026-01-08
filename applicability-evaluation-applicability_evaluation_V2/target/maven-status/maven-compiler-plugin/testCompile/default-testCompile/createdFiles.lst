@@ -1,0 +1,5 @@
+com\wslab\applicabilityevaluation\service\IntermediateShaftServiceTest.class
+com\wslab\applicabilityevaluation\service\GearboxNewServiceTest.class
+com\wslab\applicabilityevaluation\service\SternShaftServiceTest.class
+com\wslab\applicabilityevaluation\service\GrankShaftServiceTest.class
+com\wslab\applicabilityevaluation\service\PropellerNewServiceTest.class

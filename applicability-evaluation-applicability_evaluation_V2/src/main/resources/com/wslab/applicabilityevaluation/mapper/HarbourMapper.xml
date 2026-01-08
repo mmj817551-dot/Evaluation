@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper
+        PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.wslab.applicabilityevaluation.mapper.HarbourMapper">
+
+    <resultMap id="BaseResultMap" type="com.wslab.applicabilityevaluation.model.po.Harbour">
+            <id property="id" column="id" jdbcType="INTEGER"/>
+            <result property="harbourName" column="HarbourName" jdbcType="VARCHAR"/>
+            <result property="harbourCode" column="HarbourCode" jdbcType="VARCHAR"/>
+            <result property="country" column="Country" jdbcType="VARCHAR"/>
+            <result property="longitude" column="longitude" jdbcType="DECIMAL"/>
+            <result property="magneticVariation" column="MagneticVariation" jdbcType="DECIMAL"/>
+            <result property="entryAndExitPoint" column="EntryAndExitPoint" jdbcType="VARCHAR"/>
+            <result property="publiclyAnnounced" column="PubliclyAnnounced" jdbcType="TINYINT"/>
+            <result property="latitude" column="latitude" jdbcType="DECIMAL"/>
+    </resultMap>
+
+    <sql id="Base_Column_List">
+        id,HarbourName,HarbourCode,
+        Country,longitude,MagneticVariation,
+        EntryAndExitPoint,PubliclyAnnounced,latitude
+    </sql>
+</mapper>

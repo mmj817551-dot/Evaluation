@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper
+        PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.wslab.applicabilityevaluation.mapper.SternShaftMapper">
+
+    <resultMap id="BaseResultMap" type="com.wslab.applicabilityevaluation.model.po.SternShaft">
+            <id property="id" column="id" jdbcType="INTEGER"/>
+            <result property="tailShaftModel" column="tailShaftModel" jdbcType="VARCHAR"/>
+            <result property="diameter" column="diameter" jdbcType="DOUBLE"/>
+            <result property="length" column="length" jdbcType="DOUBLE"/>
+            <result property="material" column="material" jdbcType="VARCHAR"/>
+            <result property="surfaceTreatment" column="surfaceTreatment" jdbcType="VARCHAR"/>
+            <result property="bearingType" column="bearingType" jdbcType="VARCHAR"/>
+            <result property="bearingPosition" column="bearingPosition" jdbcType="VARCHAR"/>
+            <result property="lubricationMethod" column="lubricationMethod" jdbcType="VARCHAR"/>
+            <result property="sealingMethod" column="sealingMethod" jdbcType="VARCHAR"/>
+            <result property="connectionMethod" column="connectionMethod" jdbcType="VARCHAR"/>
+            <result property="maxTorque" column="maxTorque" jdbcType="DOUBLE"/>
+            <result property="maxSpeed" column="maxSpeed" jdbcType="DOUBLE"/>
+            <result property="allowableStress" column="allowableStress" jdbcType="DOUBLE"/>
+            <result property="fatigueStrength" column="fatigueStrength" jdbcType="DOUBLE"/>
+            <result property="corrosionResistance" column="corrosionResistance" jdbcType="VARCHAR"/>
+            <result property="temperatureRange" column="temperatureRange" jdbcType="VARCHAR"/>
+            <result property="toleranceRequirement" column="toleranceRequirement" jdbcType="VARCHAR"/>
+            <result property="weight" column="weight" jdbcType="DOUBLE"/>
+            <result property="manufacturer" column="manufacturer" jdbcType="VARCHAR"/>
+            <result property="certificationStandard" column="certificationStandard" jdbcType="VARCHAR"/>
+            <result property="price" column="price" jdbcType="DOUBLE"/>
+            <result property="maintenanceInterval" column="maintenanceInterval" jdbcType="DOUBLE"/>
+            <result property="maintenancePrice" column="maintenancePrice" jdbcType="DOUBLE"/>
+            <result property="applicableWaters" column="applicableWaters" jdbcType="VARCHAR"/>
+            <result property="applicablePowerSystem" column="applicablePowerSystem" jdbcType="VARCHAR"/>
+    </resultMap>
+
+    <sql id="Base_Column_List">
+        id,tailShaftModel,diameter,
+        length,material,surfaceTreatment,
+        bearingType,bearingPosition,lubricationMethod,
+        sealingMethod,connectionMethod,maxTorque,
+        maxSpeed,allowableStress,fatigueStrength,
+        corrosionResistance,temperatureRange,toleranceRequirement,
+        weight,manufacturer,certificationStandard,
+        price,maintenanceInterval,maintenancePrice,
+        applicableWaters,applicablePowerSystem
+    </sql>
+</mapper>
